@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="hello" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" editBeforeRun="true" focusToolWindowBeforeRun="true" singleton="false" REDIRECT_INPUT="true" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="cpp-p" TARGET_NAME="hello" CONFIG_NAME="hello">
+    <option name="sourceFile" value="C:\Users\krishna\Desktop\cpp-p\dequee-enquee.cpp" />
+    <option name="toolchainName" value="MinGW" />
+    <method v="2">
+      <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+    </method>
+  </configuration>
+</component>
